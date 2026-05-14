@@ -1,10 +1,20 @@
-package com.hotelapp;
+package com.pluralsight;
 
 public class Vehicle {
     private String color;
     private int numberOfPassengers;
     private int cargoCapacity;
     private int fuelCapacity;
+
+    public Vehicle(String color, int numberOfPassengers, int cargoCapacity, int fuelCapacity) {
+        this.color = color;
+        this.numberOfPassengers = numberOfPassengers;
+        this.cargoCapacity = cargoCapacity;
+        this.fuelCapacity = fuelCapacity;
+    }
+    public Vehicle() {
+    }
+
 
     public String getColor() {
         return color;
